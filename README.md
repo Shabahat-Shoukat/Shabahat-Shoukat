@@ -4,6 +4,7 @@ I'm a Software Engineering student at Asia Pacific University working toward bec
 
 ## Currently learning
 - C# fundamentals and Object-Oriented Programming
+- JAVA fundamentals and Object-Oriented Programming
 - SQL and relational databases
 - Git and GitHub
 - Web development
